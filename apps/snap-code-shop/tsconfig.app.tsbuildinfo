@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/composables/useOfflineDrafts.ts","./src/router/index.ts","./src/stores/auth.ts","./src/App.vue","./src/components/layout/AppLayout.vue","./src/components/pwa/ReloadPrompt.vue","./src/pages/Home.vue","./src/pages/Library.vue","./src/pages/Login.vue"],"version":"6.0.3"}
